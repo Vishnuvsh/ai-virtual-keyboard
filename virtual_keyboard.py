@@ -51,7 +51,7 @@ COMMON_WORDS = [
     "thanks", "please", "welcome", "yes", "no", "ok", "great", "awesome", "project", "code",
     "malayalam", "english", "computer", "laptop", "screen", "typing", "system", "feature", "smart", "test",
     "complete", "working", "ready", "file", "open", "save", "delete", "help", "problem", "solution",
-    "good", "morning", "night", "friend", "happy", "love", "awesome", "today", "tomorrow"
+    "good", "morning", "night", "friend", "happy", "love", "awesome", "today", "tomorrow", "vishnu","AI"
 ]
 
 TEXT_NORMAL  = (245, 245, 245)
